@@ -7525,6 +7525,8 @@
     "rulez.jp",
     "run",
     "run.app",
+    "runable.site",
+    "runable.tech",
     "runcontainers.dev",
     "runs.onstackit.cloud",
     "ruovat.no",
@@ -10508,5 +10510,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261128
+  "version": 20261129
 }

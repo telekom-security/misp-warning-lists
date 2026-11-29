@@ -65,7 +65,6 @@
     "antarvasna3.com",
     "anwap.media",
     "anybunny.org",
-    "aol.com",
     "apache.org",
     "aparat.com",
     "apkpure.com",
@@ -312,6 +311,7 @@
     "filmyfly.army",
     "filmyfly.broker",
     "filmyfly.care",
+    "filmyfly.church",
     "filmyfly.family",
     "filmyzilla74.com",
     "filmyzilla76.com",
@@ -1010,5 +1010,5 @@
   ],
   "name": "Top 1K most popular websites from NetAPI",
   "type": "hostname",
-  "version": 20261128
+  "version": 20261129
 }
