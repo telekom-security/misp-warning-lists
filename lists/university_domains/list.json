@@ -687,6 +687,7 @@
     "bcom.ac.uk",
     "bcou.ca",
     "bcu.ac.uk",
+    "bcu.edu.ph",
     "bdeb.qc.ca",
     "bdtf.hu",
     "bdu.edu.et",
@@ -10446,6 +10447,7 @@
     "xahu.edu.cn",
     "xauat.edu.cn",
     "xaut.edu.cn",
+    "xavier.ac.in",
     "xavier.edu",
     "xhcom.edu.cn",
     "xhu.edu.cn",
@@ -10603,5 +10605,5 @@
   ],
   "name": "University domains",
   "type": "string",
-  "version": 20261129
+  "version": 20261130
 }

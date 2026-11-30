@@ -1981,6 +1981,8 @@
     "deci.jp",
     "dedibox.fr",
     "dedyn.io",
+    "deed.page",
+    "deepdynamic.space",
     "def.br",
     "definima.io",
     "definima.net",
@@ -2912,6 +2914,7 @@
     "freight.aero",
     "frenchkiss.jp",
     "fresenius",
+    "freshasite.com",
     "friuli-v-giulia.it",
     "friuli-ve-giulia.it",
     "friuli-vegiulia.it",
@@ -10510,5 +10513,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261129
+  "version": 20261130
 }
