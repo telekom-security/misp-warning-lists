@@ -33817,6 +33817,7 @@
     ".reyou.co.kr",
     ".reyval.com.mx",
     ".reyval.mx",
+    ".rezn.ru",
     ".rezonuns.de",
     ".rezotic.ca",
     ".rezp.com",
@@ -45751,5 +45752,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261130
+  "version": 20261201
 }

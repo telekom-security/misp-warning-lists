@@ -64,6 +64,7 @@
     "antarvasna3.com",
     "anwap.media",
     "anybunny.org",
+    "aol.com",
     "apache.org",
     "aparat.com",
     "apkpure.com",
@@ -358,7 +359,6 @@
     "goo.gl",
     "goodreads.com",
     "goodreturns.in",
-    "google-analytics.com",
     "google.com",
     "google.com.hk",
     "googleadservices.com",
@@ -533,7 +533,6 @@
     "marca.com",
     "markt.de",
     "marktplaats.nl",
-    "marriott.com",
     "max.com",
     "maynoe.com",
     "mbga.jp",
@@ -917,6 +916,7 @@
     "winner.bet",
     "wired.com",
     "wise.com",
+    "withgoogle.com",
     "wixsite.com",
     "wnacg.com",
     "wonporn.com",
@@ -1010,5 +1010,5 @@
   ],
   "name": "Top 1K most popular websites from NetAPI",
   "type": "hostname",
-  "version": 20261130
+  "version": 20261201
 }
