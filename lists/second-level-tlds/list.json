@@ -8880,6 +8880,7 @@
     "theworkpc.com",
     "thick.jp",
     "thingdustdata.com",
+    "threadedstack.dev",
     "thruhere.net",
     "thuathienhue.vn",
     "tiaa",
@@ -10513,5 +10514,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261201
+  "version": 20261202
 }

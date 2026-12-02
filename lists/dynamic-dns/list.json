@@ -23127,6 +23127,7 @@
     ".lastpixel.co.uk",
     ".lasvegasanonymous.com",
     ".lasvegasanonymous.org",
+    ".lat.pe",
     ".latabernadelmartillo.com",
     ".latacz.eu",
     ".lateralgm.org",
@@ -29923,6 +29924,7 @@
     ".osana412.com",
     ".osapsalud.com.ar",
     ".osastrologos.com.br",
+    ".oscam.ml",
     ".oscardelossantos.es",
     ".osclabs.ro",
     ".oscometas.com.br",
@@ -45752,5 +45754,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261201
+  "version": 20261202
 }

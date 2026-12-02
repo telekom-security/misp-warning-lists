@@ -45945,5 +45945,5 @@
   ],
   "name": "List of known IPv4 networks belonging to datacenters and VPN providers",
   "type": "cidr",
-  "version": 20261201
+  "version": 20261202
 }
