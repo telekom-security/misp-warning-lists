@@ -968,5 +968,5 @@
   ],
   "name": "List of known Bunny.net CDN ranges",
   "type": "cidr",
-  "version": 20261202
+  "version": 20261203
 }
