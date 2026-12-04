@@ -44,6 +44,7 @@
     "archive.org",
     "arxiv.org",
     "as.com",
+    "automattic.com",
     "bandcamp.com",
     "barnesandnoble.com",
     "bbc.co.uk",
@@ -263,7 +264,6 @@
     "medium.com",
     "mega.nz",
     "messenger.com",
-    "metro.co.uk",
     "microsoft.com",
     "mirror.co.uk",
     "mit.edu",
@@ -302,6 +302,7 @@
     "nintendo.com",
     "note.com",
     "npr.org",
+    "nsw.gov.au",
     "nydailynews.com",
     "nypost.com",
     "nytimes.com",
@@ -394,7 +395,6 @@
     "springer.com",
     "sputniknews.com",
     "ssl-images-amazon.com",
-    "standard.co.uk",
     "stanford.edu",
     "statista.com",
     "steampowered.com",
@@ -486,7 +486,7 @@
     "www.yahoo.com",
     "x.com",
     "xbox.com",
-    "xing.com",
+    "xinhuanet.com",
     "yadi.sk",
     "yahoo.co.jp",
     "yandex.com",
@@ -510,5 +510,5 @@
   ],
   "name": "Top 500 domains and pages from https://moz.com/top500",
   "type": "string",
-  "version": 20261203
+  "version": 20261204
 }

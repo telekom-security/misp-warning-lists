@@ -22,6 +22,7 @@
     "172.237.146.227/32",
     "172.238.126.163/32",
     "172.239.142.176/32",
+    "198.199.72.45/32",
     "68.69.177.0/24"
   ],
   "matching_attributes": [
@@ -33,5 +34,5 @@
   ],
   "name": "ONLYSCANS (onlyscans.com / onlyscans.net) IP ranges used for scanning",
   "type": "cidr",
-  "version": 20261203
+  "version": 20261204
 }

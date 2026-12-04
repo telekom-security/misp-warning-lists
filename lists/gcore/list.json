@@ -328,5 +328,5 @@
   ],
   "name": "List of known Gcore CDN IP address ranges",
   "type": "cidr",
-  "version": 20261203
+  "version": 20261204
 }

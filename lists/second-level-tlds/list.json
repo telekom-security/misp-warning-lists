@@ -514,6 +514,7 @@
     "appengine.flow.ch",
     "apple",
     "applinzi.com",
+    "applippli.site",
     "apps-1and1.com",
     "apps-1and1.net",
     "apps.aos.qa.quanticxusercontent.com",
@@ -2426,6 +2427,7 @@
     "elblag.pl",
     "elementor.cloud",
     "elementor.cool",
+    "elf.site",
     "eliv-api.kr",
     "eliv-cdn.kr",
     "eliv-dns.kr",
@@ -5872,6 +5874,7 @@
     "mysecuritycamera.org",
     "myshopblocks.com",
     "myshopify.com",
+    "mysoftr.app",
     "myspreadshop.at",
     "myspreadshop.be",
     "myspreadshop.ca",
@@ -10347,6 +10350,7 @@
     "xport.sh",
     "xs4all.space",
     "xtooldevice.com",
+    "xver.run",
     "xwx.me",
     "xx.kg",
     "xxx",
@@ -10534,5 +10538,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261203
+  "version": 20261204
 }

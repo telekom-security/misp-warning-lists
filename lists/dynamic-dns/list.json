@@ -38266,6 +38266,7 @@
     ".stlpecas.com.br",
     ".stlwormfactory.com",
     ".stm.ar",
+    ".stmcorreo.com.ve",
     ".stmesh.net",
     ".stochastic.cc",
     ".stochern.com",
@@ -45763,5 +45764,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261203
+  "version": 20261204
 }
