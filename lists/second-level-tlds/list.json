@@ -3643,8 +3643,8 @@
     "hepforge.org",
     "her.jp",
     "herad.no",
-    "hercules-app.com",
     "hercules-dev.com",
+    "hercules.cloud",
     "here",
     "here-for-more.info",
     "here.now",
@@ -10538,5 +10538,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261204
+  "version": 20261205
 }
