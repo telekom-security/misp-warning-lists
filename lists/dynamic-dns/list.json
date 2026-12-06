@@ -32162,6 +32162,8 @@
     ".project-alfa.ru",
     ".project-mind.info",
     ".project.li",
+    ".project25.space",
+    ".project25.xyz",
     ".projectdata.ch",
     ".projectdeko.net",
     ".projectdev.net",
@@ -45764,5 +45766,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261205
+  "version": 20261206
 }
