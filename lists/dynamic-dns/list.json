@@ -22846,6 +22846,7 @@
     ".labsaya.xyz",
     ".labsi.ar",
     ".labulesca.it",
+    ".laburi.es",
     ".labuschagne.co.za",
     ".labyc.com.ar",
     ".lacabana.eu",
@@ -45766,5 +45767,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261206
+  "version": 20261207
 }

@@ -54,5 +54,5 @@
   ],
   "name": "Shadowserver IP-Ranges, pot. used for Scanning",
   "type": "cidr",
-  "version": 20261206
+  "version": 20261207
 }

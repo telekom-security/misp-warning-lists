@@ -870,6 +870,7 @@
     "bayern",
     "bb",
     "bbc",
+    "bbroot.com",
     "bbs.tr",
     "bbt",
     "bbva",
@@ -1054,6 +1055,7 @@
     "bostik",
     "boston",
     "bot",
+    "bot.cd",
     "botda.sh",
     "botdash.app",
     "botdash.dev",
@@ -4946,6 +4948,7 @@
     "kz.ci",
     "l-o-g-i-n.de",
     "l.bg",
+    "l.cd",
     "l.se",
     "la",
     "la-spezia.it",
@@ -10557,5 +10560,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261206
+  "version": 20261207
 }
