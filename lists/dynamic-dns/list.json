@@ -62,6 +62,7 @@
     ".1-cl.com",
     ".100-p.ru",
     ".100003.xyz",
+    ".100040.xyz",
     ".1000doors.com",
     ".1000pizzas.com",
     ".1000views.com",
@@ -544,6 +545,7 @@
     ".719.ch",
     ".722.me",
     ".72724243473.de",
+    ".72745.com",
     ".72899.com",
     ".73140.net",
     ".735happ.com",
@@ -17485,6 +17487,7 @@
     ".hceu.com.ar",
     ".hcf.org.za",
     ".hcfb.cl",
+    ".hciledcloud.com",
     ".hcileds.com",
     ".hclub.ar",
     ".hcnworld.com",
@@ -19055,6 +19058,7 @@
     ".impactbs.my",
     ".impactelements.co.za",
     ".impactephemere.com",
+    ".impactfagaras.ro",
     ".impactgaming.com",
     ".impactizer.com",
     ".impala-indonesia.com",
@@ -19938,6 +19942,7 @@
     ".ishuhozyaina.com",
     ".ishwor-shrestha.com.np",
     ".isid.hk",
+    ".isidis.ru",
     ".isigonis.gr",
     ".isiklik.net",
     ".isitajordyn.net",
@@ -45767,5 +45772,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261208
+  "version": 20261209
 }

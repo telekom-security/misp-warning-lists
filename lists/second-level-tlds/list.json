@@ -224,6 +224,7 @@
     "agdenes.no",
     "agematsu.nagano.jp",
     "agency",
+    "agent37.app",
     "agental.site",
     "agents.aero",
     "agilevibes.app",
@@ -1618,6 +1619,7 @@
     "codepen.dev",
     "codes",
     "codespot.com",
+    "codigate.app",
     "coffee",
     "cog.mi.us",
     "col.ng",
@@ -3157,6 +3159,7 @@
     "georgia.su",
     "germanynorth-01.azurewebsites.net",
     "germanywestcentral-01.azurewebsites.net",
+    "getadri.app",
     "getmyip.com",
     "gets-it.net",
     "gf",
@@ -4112,6 +4115,7 @@
     "int.tj",
     "int.ve",
     "int.vn",
+    "int.yt",
     "international",
     "internet-dns.de",
     "internet.in",
@@ -6652,6 +6656,7 @@
     "on.staging.expo.app",
     "on.vn",
     "onagawa.miyagi.jp",
+    "onamp.dev",
     "oncilla.mythic-beasts.com",
     "ondigitalocean.app",
     "one",
@@ -8295,6 +8300,7 @@
     "shiojiri.nagano.jp",
     "shioya.tochigi.jp",
     "ship.place",
+    "shipo.dev",
     "shipstatic.com",
     "shiptoday.app",
     "shiptoday.build",
@@ -9504,6 +9510,7 @@
     "vao.it",
     "vapor.cloud",
     "vaporcloud.io",
+    "var.re",
     "vardo.no",
     "varese.it",
     "varggat.no",
@@ -9890,6 +9897,7 @@
     "wuoz.gov.pl",
     "wv.us",
     "www.ro",
+    "wwxx.uk",
     "wy.us",
     "wz.io",
     "wz.org",
@@ -10551,6 +10559,7 @@
     "zuerich",
     "zushi.kanagawa.jp",
     "zw",
+    "zz.ac",
     "zzo.kr"
   ],
   "matching_attributes": [
@@ -10560,5 +10569,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261208
+  "version": 20261209
 }

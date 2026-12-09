@@ -745,5 +745,5 @@
   ],
   "name": "List of known IPv6 networks belonging to common VPN providers",
   "type": "cidr",
-  "version": 20261208
+  "version": 20261209
 }
