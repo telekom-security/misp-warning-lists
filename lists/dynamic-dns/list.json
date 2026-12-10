@@ -11473,6 +11473,7 @@
     ".dosug-novokujbyshevsk.ru",
     ".dosug-shhyolkovo.ru",
     ".dotalot.dk",
+    ".dotapp.gr",
     ".dotatdot.net",
     ".dotcomindia.com",
     ".dotech.com.br",
@@ -18689,6 +18690,7 @@
     ".iceboard.co.id",
     ".icecapadestheblade.com",
     ".icecreamandcats.com",
+    ".icecube.cl",
     ".icedaq.ch",
     ".icefireworld.ga",
     ".icefoc.org",
@@ -20011,6 +20013,7 @@
     ".isukato.com",
     ".isukato.de",
     ".isumm.ro",
+    ".isunas.de",
     ".isuper.pt",
     ".isupon.us",
     ".isuptech.com",
@@ -45772,5 +45775,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261209
+  "version": 20261210
 }

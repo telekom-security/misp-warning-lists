@@ -524,6 +524,7 @@
     "apps.fbsbx.com",
     "apps.grok.bot",
     "apps.lair.io",
+    "apps.mistral.run",
     "appspacehosted.com",
     "appspaceusercontent.com",
     "appspot.com",
@@ -1465,6 +1466,7 @@
     "cloud.int.apple",
     "cloud.interhostsolutions.be",
     "cloud.metacentrum.cz",
+    "cloud.mistral.run",
     "cloud.modelence.app",
     "cloud.nospamproxy.com",
     "cloud.run",
@@ -1887,6 +1889,7 @@
     "ct.it",
     "ct.us",
     "ctfcloud.net",
+    "ctfd.io",
     "cu",
     "cue.ec",
     "cuiaba.br",
@@ -2956,6 +2959,9 @@
     "friulivgiulia.it",
     "frl",
     "frmr.app",
+    "frmr.build",
+    "frmr.link",
+    "frmr.run",
     "frogans",
     "frogn.no",
     "froland.no",
@@ -5003,6 +5009,7 @@
     "lamdong.vn",
     "lamer",
     "lanbib.se",
+    "lancert.dev",
     "land",
     "land-4-sale.us",
     "landing.myjino.ru",
@@ -10569,5 +10576,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261209
+  "version": 20261210
 }
