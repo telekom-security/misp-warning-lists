@@ -8521,5 +8521,5 @@
   ],
   "name": "List of known IPv6 networks belonging to datacenters and VPN providers",
   "type": "cidr",
-  "version": 20261210
+  "version": 20261211
 }

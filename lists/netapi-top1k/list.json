@@ -508,7 +508,6 @@
     "livescore.com",
     "livescore.cz",
     "lk21official.cc",
-    "loc.gov",
     "login.gov",
     "loobygamesonline.com",
     "lookmovie2.to",
@@ -619,6 +618,7 @@
     "npr.org",
     "nu.nl",
     "nustargame.com",
+    "nvidia.com",
     "nytimes.com",
     "nz.ua",
     "oddspark.com",
@@ -1010,5 +1010,5 @@
   ],
   "name": "Top 1K most popular websites from NetAPI",
   "type": "hostname",
-  "version": 20261210
+  "version": 20261211
 }
