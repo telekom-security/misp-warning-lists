@@ -2247,6 +2247,7 @@
     ".amertrax.pl",
     ".amestris.cl",
     ".amfid.ch",
+    ".amgcobranza.com.mx",
     ".amhitech.my",
     ".amiausa.com",
     ".amibirla.com",
@@ -14957,6 +14958,7 @@
     ".freeddns.uk",
     ".freeddns.us",
     ".freedi.tk",
+    ".freedns.bearstool.com",
     ".freedns.chromebook.digital",
     ".freedns.net.br",
     ".freedns.rocks",
@@ -28018,6 +28020,7 @@
     ".navyk.web.id",
     ".nawi.web.id",
     ".nawiscool.com",
+    ".nax.cl",
     ".nayama.com.np",
     ".nazari.org",
     ".nazario.com.mx",
@@ -36439,6 +36442,7 @@
     ".shristykiran.com.np",
     ".shrpnt.com",
     ".shrtlink.ml",
+    ".shtorny.com",
     ".shuangqitours.com.np",
     ".shubhamgiri.com.np",
     ".shubhammedia.com.np",
@@ -45782,5 +45786,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261211
+  "version": 20261212
 }

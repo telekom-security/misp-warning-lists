@@ -219,5 +219,5 @@
   ],
   "name": "CRL and OCSP domains",
   "type": "string",
-  "version": 20261211
+  "version": 20261212
 }

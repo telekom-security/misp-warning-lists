@@ -71,7 +71,6 @@
     "buydomains.com",
     "buzzfeed.com",
     "ca.gov",
-    "calameo.com",
     "calendar.google.com",
     "cambridge.org",
     "canva.com",
@@ -139,7 +138,6 @@
     "eventbrite.com",
     "evernote.com",
     "example.com",
-    "excite.co.jp",
     "expireddomains.com",
     "express.co.uk",
     "facebook.com",
@@ -252,6 +250,7 @@
     "loc.gov",
     "lycos.com",
     "m.wikipedia.org",
+    "macrumors.com",
     "mail.google.com",
     "mail.ru",
     "maps.google.com",
@@ -434,6 +433,7 @@
     "translate.google.com",
     "tripadvisor.com",
     "trustpilot.com",
+    "twimg.com",
     "twitch.tv",
     "twitter.com",
     "ucoz.ru",
@@ -510,5 +510,5 @@
   ],
   "name": "Top 500 domains and pages from https://moz.com/top500",
   "type": "string",
-  "version": 20261211
+  "version": 20261212
 }
