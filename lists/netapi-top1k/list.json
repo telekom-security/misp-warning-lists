@@ -66,6 +66,7 @@
     "animanch.com",
     "antarvasna3.com",
     "anybunny.org",
+    "aol.com",
     "apache.org",
     "aparat.com",
     "apkpure.com",
@@ -877,7 +878,6 @@
     "uol.com.br",
     "ups.com",
     "upskirt.tv",
-    "usatoday.com",
     "usps.com",
     "vanityfair.it",
     "varzesh3.ir",
@@ -1010,5 +1010,5 @@
   ],
   "name": "Top 1K most popular websites from NetAPI",
   "type": "hostname",
-  "version": 20261212
+  "version": 20261213
 }
