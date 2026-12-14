@@ -2425,6 +2425,7 @@
     "educator.aero",
     "edugit.io",
     "ee",
+    "ee.cd",
     "ee.eu.org",
     "eek.jp",
     "eero-stage.online",
@@ -10601,5 +10602,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261213
+  "version": 20261214
 }

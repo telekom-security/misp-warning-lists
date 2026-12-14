@@ -15,6 +15,7 @@
     ".00z.us",
     ".010.is",
     ".01010101.xyz",
+    ".01012028.xyz",
     ".01092015.ru",
     ".010939.xyz",
     ".012914464.xyz",
@@ -13161,6 +13162,7 @@
     ".eroig.es",
     ".eroleep.com",
     ".eroman.com.ar",
+    ".eromaxe.com",
     ".erotikload.at",
     ".erp-masterclass.com",
     ".error691.info",
@@ -14072,6 +14074,7 @@
     ".fcmifi.ru",
     ".fcntl.net",
     ".fcoromo.xyz",
+    ".fcr.sk",
     ".fdfcy.cn",
     ".fdigital.com.ar",
     ".fdlab.ru",
@@ -45787,5 +45790,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261213
+  "version": 20261214
 }
