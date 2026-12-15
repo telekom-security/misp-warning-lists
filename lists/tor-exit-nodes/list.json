@@ -788,5 +788,5 @@
   ],
   "name": "List of known Tor exit nodes",
   "type": "cidr",
-  "version": 20261214
+  "version": 20261215
 }
