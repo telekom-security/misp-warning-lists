@@ -570,6 +570,7 @@
     "moviezda.me",
     "mozilla.org",
     "mp.gov.in",
+    "msftconnecttest.com",
     "msn.com",
     "mundodeportivo.com",
     "musicdel.ir",
@@ -851,7 +852,6 @@
     "tradingview.com",
     "trendyol.com",
     "trilltrill.jp",
-    "tripadvisor.com",
     "triplinkintl.com",
     "triunfobet.com",
     "trustpilot.com",
@@ -1010,5 +1010,5 @@
   ],
   "name": "Top 1K most popular websites from NetAPI",
   "type": "hostname",
-  "version": 20261216
+  "version": 20261217
 }

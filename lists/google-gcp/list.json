@@ -513,5 +513,5 @@
   ],
   "name": "List of known GCP (Google Cloud Platform) IP address ranges",
   "type": "cidr",
-  "version": 20261216
+  "version": 20261217
 }

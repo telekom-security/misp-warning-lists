@@ -25964,6 +25964,7 @@
     ".metaleo.ar",
     ".metalexchange.ro",
     ".metallicstream.info",
+    ".metallicstream.org",
     ".metallicstream.pro",
     ".metalmixpara.com.br",
     ".metalnew.com.br",
@@ -38867,6 +38868,7 @@
     ".svengalipress.com.au",
     ".svenhorsheim.com",
     ".svennis.ro",
+    ".svenseebeck.de",
     ".svenskasnacks.se",
     ".svensons.us",
     ".svetec.guru",
@@ -45792,5 +45794,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261216
+  "version": 20261217
 }
