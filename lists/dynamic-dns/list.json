@@ -6452,6 +6452,7 @@
     ".caciquetec.cl",
     ".cacloud.tk",
     ".cactuschill.com",
+    ".cactuschill.net",
     ".cactusmaipu.cl",
     ".cacyp.com.ar",
     ".cadancesolutions.com",
@@ -10520,6 +10521,7 @@
     ".deore.one.pl",
     ".depablos.cat",
     ".deparra.cl",
+    ".departiq.eu",
     ".depechemodecoiffure.ch",
     ".depentikarki.com.np",
     ".depetrising.com.ar",
@@ -39635,6 +39637,7 @@
     ".technologywrangler.com",
     ".technonook.com",
     ".technopagans.com",
+    ".technopagans.eu",
     ".technoprint.me",
     ".technoreform.com",
     ".technosyspak.com",
@@ -45794,5 +45797,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261217
+  "version": 20261218
 }

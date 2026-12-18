@@ -246,5 +246,5 @@
   ],
   "name": "Scanners from various universities IP ranges used for scanning",
   "type": "cidr",
-  "version": 20261217
+  "version": 20261218
 }

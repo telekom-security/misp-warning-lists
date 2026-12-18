@@ -9711,7 +9711,6 @@
     "wa.us",
     "wada.nagano.jp",
     "wadl.top",
-    "wafflecell.com",
     "wajiki.tokushima.jp",
     "wajima.ishikawa.jp",
     "wakasa.fukui.jp",
@@ -10604,5 +10603,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261217
+  "version": 20261218
 }

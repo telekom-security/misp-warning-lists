@@ -42,6 +42,7 @@
     "amazon.ca",
     "amazon.co.jp",
     "amazon.co.uk",
+    "amazon.co.za",
     "amazon.com",
     "amazon.com.au",
     "amazon.com.br",
@@ -64,6 +65,7 @@
     "animanch.com",
     "antarvasna3.com",
     "anybunny.org",
+    "aol.com",
     "apache.org",
     "aparat.com",
     "apkpure.com",
@@ -152,7 +154,6 @@
     "calculator.net",
     "calendly.com",
     "caliente.mx",
-    "cambridge.org",
     "canva.com",
     "capcut.com",
     "cardekho.com",
@@ -570,7 +571,6 @@
     "moviezda.me",
     "mozilla.org",
     "mp.gov.in",
-    "msftconnecttest.com",
     "msn.com",
     "mundodeportivo.com",
     "musicdel.ir",
@@ -1010,5 +1010,5 @@
   ],
   "name": "Top 1K most popular websites from NetAPI",
   "type": "hostname",
-  "version": 20261217
+  "version": 20261218
 }
