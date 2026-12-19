@@ -256,5 +256,5 @@
   ],
   "name": "List of known DigitalOcean IP address ranges",
   "type": "cidr",
-  "version": 20261218
+  "version": 20261219
 }
