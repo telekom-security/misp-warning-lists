@@ -6456,6 +6456,7 @@
     ".cacloud.tk",
     ".cactuschill.com",
     ".cactuschill.net",
+    ".cactuschill.org",
     ".cactusmaipu.cl",
     ".cacyp.com.ar",
     ".cadancesolutions.com",
@@ -13913,6 +13914,7 @@
     ".famille-larsonneur.eu",
     ".family-lo.com",
     ".family-wuethrich.ch",
+    ".family-xyz.com",
     ".family.web.id",
     ".familybus.pt",
     ".familyclinic.hk",
@@ -45802,5 +45804,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261219
+  "version": 20261220
 }

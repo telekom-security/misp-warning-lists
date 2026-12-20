@@ -163,6 +163,7 @@
     "g.page",
     "geo.io",
     "get.google.com",
+    "getpocket.com",
     "gettyimages.com",
     "ggpht.com",
     "giphy.com",
@@ -223,7 +224,6 @@
     "instagram.com",
     "instructables.com",
     "intel.com",
-    "interia.pl",
     "ipv4.google.com",
     "issuu.com",
     "istockphoto.com",
@@ -510,5 +510,5 @@
   ],
   "name": "Top 500 domains and pages from https://moz.com/top500",
   "type": "string",
-  "version": 20261219
+  "version": 20261220
 }
