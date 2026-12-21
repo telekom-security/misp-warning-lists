@@ -29925,6 +29925,7 @@
     ".orlandobestinvest.com",
     ".orlandopaoletta.com.ar",
     ".orlov-home.ru",
+    ".orlovpro.ru",
     ".orlovsistemas.es",
     ".ormadeco.ch",
     ".ormstonfamily.com",
@@ -40621,6 +40622,7 @@
     ".tiagopiazza.com.br",
     ".tianabuenosaires.com.ar",
     ".tiandelady.com",
+    ".tianderomania.ro",
     ".tianweiliu.com",
     ".tiatex.com",
     ".tibet.org",
@@ -45804,5 +45806,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261220
+  "version": 20261221
 }
