@@ -11429,5 +11429,5 @@
   ],
   "name": "List of known IPv4 networks belonging to common VPN providers",
   "type": "cidr",
-  "version": 20261221
+  "version": 20261222
 }
