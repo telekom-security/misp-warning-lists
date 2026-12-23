@@ -14460,6 +14460,7 @@
     ".fitboard.ru",
     ".fitdog.ru",
     ".fitdv.com",
+    ".fitenite.co.za",
     ".fithelp.net",
     ".fitkraft.com",
     ".fitnesscork.com",
@@ -34391,6 +34392,7 @@
     ".room4rent.cl",
     ".roomblitz.com",
     ".roommate.cl",
+    ".roongtagroup.com.np",
     ".roosafamily.org",
     ".roosterdesigns.fi",
     ".roostermexico.com.mx",
@@ -38600,6 +38602,7 @@
     ".sujanluitel.com.np",
     ".sujitamaharjan.com.np",
     ".sujitk.com.np",
+    ".sujittudu.com.np",
     ".sukabli.at",
     ".sukably.at",
     ".suklje.net",
@@ -45806,5 +45809,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261222
+  "version": 20261223
 }
