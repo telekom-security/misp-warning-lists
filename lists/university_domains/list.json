@@ -4904,6 +4904,7 @@
     "mkuhyd.com",
     "mkv2.mah.nic.in",
     "mlaw.edu",
+    "mlc-wels.edu",
     "mlqu.edu.ph",
     "mlsbu.ac.uk",
     "mlsu.ac.in",
@@ -10608,5 +10609,5 @@
   ],
   "name": "University domains",
   "type": "string",
-  "version": 20261223
+  "version": 20261224
 }

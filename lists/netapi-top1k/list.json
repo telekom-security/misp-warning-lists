@@ -9,6 +9,7 @@
     "2osb.com",
     "3bmeteo.com",
     "5movierulz.dentist",
+    "5movierulz.diamonds",
     "5movierulz.financial",
     "5movierulz.furniture",
     "5movierulz.holdings",
@@ -375,7 +376,6 @@
     "gst.gov.in",
     "gstatic.com",
     "gvt1.com",
-    "gvt2.com",
     "gwfb.net",
     "gzone.ph",
     "h264.io",
@@ -1010,5 +1010,5 @@
   ],
   "name": "Top 1K most popular websites from NetAPI",
   "type": "hostname",
-  "version": 20261223
+  "version": 20261224
 }

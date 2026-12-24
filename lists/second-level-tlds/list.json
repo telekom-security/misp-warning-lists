@@ -518,6 +518,7 @@
     "appengine.flow.ch",
     "apple",
     "applippli.site",
+    "appmedo.com",
     "apps-1and1.com",
     "apps-1and1.net",
     "apps.aos.qa.quanticxusercontent.com",
@@ -528,6 +529,7 @@
     "apps.grok.bot",
     "apps.lair.io",
     "apps.mistral.run",
+    "apps.redo.cloud",
     "appspacehosted.com",
     "appspaceusercontent.com",
     "appspot.com",
@@ -3860,6 +3862,7 @@
     "hostilo.page",
     "hosting",
     "hosting-cluster.nl",
+    "hosting.agentlab.page",
     "hosting.agentlab.run",
     "hosting.myjino.ru",
     "hosting.ovh.net",
@@ -7198,6 +7201,7 @@
     "podlasie.pl",
     "podzone.net",
     "podzone.org",
+    "poehali.ws",
     "pohl",
     "point2this.com",
     "pointto.us",
@@ -7268,6 +7272,7 @@
     "preview.site",
     "preview.vekrunapp.com",
     "preview.xmit.co",
+    "previewship.net",
     "prg1-zerops.zone",
     "pri.ee",
     "pride.moe",
@@ -10633,5 +10638,5 @@
   ],
   "name": "Second level TLDs as known by Mozilla Foundation",
   "type": "string",
-  "version": 20261223
+  "version": 20261224
 }

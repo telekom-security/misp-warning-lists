@@ -1143,6 +1143,7 @@
     ".adina.ee",
     ".adipeq.cl",
     ".adipur.com",
+    ".adirondack-camp.com",
     ".adirondackpc.com",
     ".adis.web.id",
     ".adisen.net",
@@ -3471,6 +3472,7 @@
     ".atemtherapieausbildung.ch",
     ".atemy.name",
     ".atemycookie.com",
+    ".atendo.ar",
     ".aterymsrl.com.ar",
     ".atf.com.np",
     ".atforis.com",
@@ -16235,6 +16237,7 @@
     ".glowtech.com.br",
     ".gls-drone-pilot.com",
     ".glsolutions.com.ar",
+    ".glsys.ca",
     ".glucyte.com",
     ".glupok.ru",
     ".glxnk.com",
@@ -45809,5 +45812,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261223
+  "version": 20261224
 }
