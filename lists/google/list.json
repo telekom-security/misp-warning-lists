@@ -1025,6 +1025,7 @@
     "agnss.goog",
     "agoogleaday.com",
     "ai.com",
+    "ai.dev",
     "ai.google",
     "ai.google.com",
     "ai.google.dev",
@@ -1058,6 +1059,8 @@
     "alkalicore-pa.clients6.google.com",
     "alkalimakersuite-pa.clients.google.com",
     "alkalimakersuite-pa.clients6.google.com",
+    "alkalimakersuiteapplets.pa.clients.google.com",
+    "alkalimakersuiteapplets.pa.clients6.google.com",
     "all-about-that-ace-1.firebaseio.com",
     "allaboutronaldo-da400.firebaseio.com",
     "allo.google.com",
@@ -7578,5 +7581,5 @@
   ],
   "name": "List of known google domains",
   "type": "hostname",
-  "version": 20261224
+  "version": 20261225
 }

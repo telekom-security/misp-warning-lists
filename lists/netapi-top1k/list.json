@@ -149,7 +149,6 @@
     "bsky.app",
     "bt.dk",
     "businessinsider.com",
-    "ca.gov",
     "caixa.gov.br",
     "calculator.net",
     "calendly.com",
@@ -376,6 +375,7 @@
     "gst.gov.in",
     "gstatic.com",
     "gvt1.com",
+    "gvt2.com",
     "gwfb.net",
     "gzone.ph",
     "h264.io",
@@ -619,6 +619,7 @@
     "nova.rs",
     "novinky.cz",
     "npr.org",
+    "ntp.org",
     "nu.nl",
     "nustargame.com",
     "nvidia.com",
@@ -721,7 +722,6 @@
     "rusoska.live",
     "rutube.ru",
     "sacnilk.com",
-    "sagepub.com",
     "sahibinden.com",
     "salonboard.com",
     "sambad.com",
@@ -1010,5 +1010,5 @@
   ],
   "name": "Top 1K most popular websites from NetAPI",
   "type": "hostname",
-  "version": 20261224
+  "version": 20261225
 }
