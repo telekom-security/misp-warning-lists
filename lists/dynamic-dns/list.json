@@ -19598,6 +19598,7 @@
     ".internetzninja.com",
     ".internexum.cl",
     ".interno-team.ru",
+    ".internscout.co.uk",
     ".interohm.org",
     ".interopticon.net",
     ".interplan.com.mx",
@@ -29732,6 +29733,7 @@
     ".opencall-api.com",
     ".opencdn.com.br",
     ".openchain.pt",
+    ".openchoice.cl",
     ".openclubparana.com.ar",
     ".opencomms.org",
     ".opencredentials.org",
@@ -45812,5 +45814,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261225
+  "version": 20261226
 }

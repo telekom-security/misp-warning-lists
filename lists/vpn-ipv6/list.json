@@ -611,6 +611,11 @@
     "2a11:9a00::/29",
     "2a11:b340::/29",
     "2a11:c000::/29",
+    "2a11:eb80::/32",
+    "2a11:eb83::/32",
+    "2a11:eb85::/32",
+    "2a11:eb86::/31",
+    "2a11:ee00::/29",
     "2a12:1780::/29",
     "2a12:1c0::/29",
     "2a12:2f00::/29",
@@ -699,5 +704,5 @@
   ],
   "name": "List of known IPv6 networks belonging to common VPN providers",
   "type": "cidr",
-  "version": 20261225
+  "version": 20261226
 }
