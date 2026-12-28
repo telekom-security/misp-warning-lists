@@ -3026,6 +3026,7 @@
     "hlaflru.edu.cn",
     "hljcu.edu.cn",
     "hlju.edu.cn",
+    "hlu.edu.vn",
     "hm.edu",
     "hmc.edu",
     "hmdk-stuttgart.de",
@@ -3150,6 +3151,7 @@
     "hua.gr",
     "huaf.edu.vn",
     "hubu.edu.cn",
+    "huc.edu.vn",
     "hud.ac.uk",
     "hue.ac.jp",
     "hueuni.edu.vn",
@@ -3173,6 +3175,7 @@
     "huntington.edu",
     "huntingtonjuniorcollege.edu",
     "hupe.hu",
+    "huph.edu.vn",
     "huron.ac.uk",
     "huronuc.on.ca",
     "hus.edu.vn",
@@ -8164,6 +8167,7 @@
     "uece.br",
     "uees.edu.ec",
     "uees.edu.sv",
+    "uef.fi",
     "uef.ru",
     "uefs.br",
     "ueh.edu.ht",
@@ -9564,7 +9568,6 @@
     "upf.tche.br",
     "upg-ploiesti.ro",
     "uph.edu",
-    "uphighschoolcebu.edu.ph",
     "uphr.edu.ph",
     "upi.edu",
     "upiig.ipn.mx",
@@ -10609,5 +10612,5 @@
   ],
   "name": "University domains",
   "type": "string",
-  "version": 20261227
+  "version": 20261228
 }

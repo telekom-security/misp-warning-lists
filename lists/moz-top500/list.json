@@ -195,7 +195,6 @@
     "gstatic.com",
     "guardian.co.uk",
     "harvard.edu",
-    "hatena.blog",
     "hatena.ne.jp",
     "hbr.org",
     "history.com",
@@ -254,6 +253,7 @@
     "loc.gov",
     "lycos.com",
     "m.wikipedia.org",
+    "macrumors.com",
     "mail.google.com",
     "mail.ru",
     "maps.google.com",
@@ -510,5 +510,5 @@
   ],
   "name": "Top 500 domains and pages from https://moz.com/top500",
   "type": "string",
-  "version": 20261227
+  "version": 20261228
 }
