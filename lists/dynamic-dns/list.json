@@ -13237,6 +13237,7 @@
     ".esgdrc.com",
     ".esgemsedu.mx",
     ".esgingenieria.cl",
+    ".esgo.tw",
     ".eshep.net",
     ".eshine.ru",
     ".esiddns.net",
@@ -24070,6 +24071,7 @@
     ".lolomgwtfbbq.info",
     ".lolpixel.it",
     ".lomaene.com",
+    ".lomasalto.com",
     ".lomasturismo.tur.ar",
     ".lomejordel.com",
     ".lomtiki.ru",
@@ -31903,6 +31905,7 @@
     ".praklitim.net",
     ".praksd.com",
     ".praksis.com.my",
+    ".praktix.space",
     ".pralad.com.np",
     ".pramienok.sk",
     ".pranabpradhananga.com.np",
@@ -38067,6 +38070,7 @@
     ".stalgratia.nl",
     ".stalheim.net",
     ".stalhembygg.se",
+    ".stall1.nu",
     ".stalouis.com",
     ".stami-be.ch",
     ".stamm.ca",
@@ -40396,6 +40400,7 @@
     ".theribbitrally.org",
     ".theriens.com",
     ".therightcliq.com",
+    ".thermalpredator.com",
     ".therockmfg.com",
     ".therodemanns.com",
     ".therourkefamily.com",
@@ -45817,5 +45822,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261229
+  "version": 20261230
 }

@@ -880,5 +880,5 @@
   ],
   "name": "List of known Oracle Cloud Infrastructure (OCI) IP address ranges",
   "type": "cidr",
-  "version": 20261229
+  "version": 20261230
 }

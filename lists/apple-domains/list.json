@@ -959,6 +959,7 @@
     "developer-advisor.com",
     "developer.apple.com",
     "developerservices2.apple.com",
+    "device-config.pcms.apple.com",
     "device-manager.us",
     "deviceenrollment.apple.com",
     "deviceservices-external.apple.com",
@@ -1916,5 +1917,5 @@
   ],
   "name": "List of known Apple hosts for enterprise networks",
   "type": "hostname",
-  "version": 20261229
+  "version": 20261230
 }
