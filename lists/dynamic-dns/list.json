@@ -25485,6 +25485,7 @@
     ".maxbleck.tk",
     ".maxcold.ru",
     ".maxedouttech.com",
+    ".maxfishman.net",
     ".maxi.ar",
     ".maxifi.co.za",
     ".maxil-dev.pl",
@@ -45822,5 +45823,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261230
+  "version": 20261231
 }

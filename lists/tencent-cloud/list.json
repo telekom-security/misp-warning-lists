@@ -262,6 +262,7 @@
     "62.234.0.0/16",
     "81.68.0.0/14",
     "82.156.0.0/15",
+    "82.22.161.0/24",
     "94.191.0.0/17"
   ],
   "matching_attributes": [
@@ -273,5 +274,5 @@
   ],
   "name": "List of known Tencent Cloud IP address ranges",
   "type": "cidr",
-  "version": 20261230
+  "version": 20261231
 }
