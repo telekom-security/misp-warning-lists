@@ -634,5 +634,5 @@
   ],
   "name": "List of known OVH Cluster IPs",
   "type": "cidr",
-  "version": 20261231
+  "version": 20270101
 }

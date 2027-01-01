@@ -356,5 +356,5 @@
   ],
   "name": "List of known Alibaba Cloud IP address ranges",
   "type": "cidr",
-  "version": 20261231
+  "version": 20270101
 }

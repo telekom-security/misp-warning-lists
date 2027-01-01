@@ -150,7 +150,6 @@
     "bt.dk",
     "businessinsider.com",
     "bybanking.com",
-    "ca.gov",
     "caixa.gov.br",
     "calculator.net",
     "calendly.com",
@@ -603,6 +602,7 @@
     "netkeiba.com",
     "newtoki1.org",
     "nexusmods.com",
+    "nflxso.net",
     "nfse.gov.br",
     "nginx.com",
     "nginx.org",
@@ -1010,5 +1010,5 @@
   ],
   "name": "Top 1K most popular websites from NetAPI",
   "type": "hostname",
-  "version": 20261231
+  "version": 20270101
 }

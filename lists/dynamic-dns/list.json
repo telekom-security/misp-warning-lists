@@ -5348,6 +5348,7 @@
     ".blinkbase.com",
     ".blinklab.com",
     ".blinuxshell.ir",
+    ".bliq.cc",
     ".blissis.ch",
     ".blitzpidsmp.tk",
     ".blitztransit.net",
@@ -45823,5 +45824,5 @@
   ],
   "name": "List of known dynamic DNS domains",
   "type": "hostname",
-  "version": 20261231
+  "version": 20270101
 }

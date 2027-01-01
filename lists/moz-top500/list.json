@@ -45,6 +45,7 @@
     "archive.org",
     "arxiv.org",
     "as.com",
+    "automattic.com",
     "bandcamp.com",
     "barnesandnoble.com",
     "bbc.co.uk",
@@ -141,6 +142,7 @@
     "eventbrite.com",
     "evernote.com",
     "example.com",
+    "excite.co.jp",
     "expireddomains.com",
     "express.co.uk",
     "facebook.com",
@@ -204,7 +206,6 @@
     "house.gov",
     "hp.com",
     "huawei.com",
-    "hubspot.com",
     "huffingtonpost.com",
     "huffpost.com",
     "hugedomains.com",
@@ -397,7 +398,6 @@
     "sputniknews.com",
     "ssl-images-amazon.com",
     "stanford.edu",
-    "statista.com",
     "steampowered.com",
     "storage.googleapis.com",
     "stuff.co.nz",
@@ -510,5 +510,5 @@
   ],
   "name": "Top 500 domains and pages from https://moz.com/top500",
   "type": "string",
-  "version": 20261231
+  "version": 20270101
 }
