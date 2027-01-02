@@ -31,7 +31,6 @@
     "addtoany.com",
     "administracionelectronica.gob.es",
     "adobe.com",
-    "adtrafficquality.google",
     "afip.gob.ar",
     "afribaba.com",
     "aftonbladet.se",
@@ -538,7 +537,6 @@
     "max.com",
     "maynoe.com",
     "mbga.jp",
-    "mdpi.com",
     "meb.gov.tr",
     "mechacomic.jp",
     "mediaexpert.pl",
@@ -648,6 +646,7 @@
     "ouest-france.fr",
     "oup.com",
     "outlook.com",
+    "ovhcloud.com",
     "ozon.ru",
     "p4455.com",
     "packzy.com",
@@ -906,6 +905,7 @@
     "weibo.com",
     "welt.de",
     "whatsapp.com",
+    "whatsapp.net",
     "who.int",
     "wikimedia.org",
     "wikipedia.org",
@@ -1010,5 +1010,5 @@
   ],
   "name": "Top 1K most popular websites from NetAPI",
   "type": "hostname",
-  "version": 20270101
+  "version": 20270102
 }
